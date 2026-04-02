@@ -1,21 +1,11 @@
-import { Inter, Montserrat, Plus_Jakarta_Sans } from 'next/font/google';
+import { Raleway } from 'next/font/google';
 
-const inter = Inter({
+const raleway = Raleway({
   subsets: ['latin'],
-  variable: '--font-inter',
+  variable: '--font-raleway',
 });
 
-const montserrat = Montserrat({
-  subsets: ['latin'],
-  variable: '--font-montserrat',
-});
-
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  variable: '--font-jakarta',
-});
-
-const fonts = [inter, montserrat, jakarta];
+const fonts = [raleway];
 
 const font_variables = fonts.map((font) => font.variable);
 const font_string = font_variables.join(' ');

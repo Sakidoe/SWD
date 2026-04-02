@@ -102,7 +102,7 @@ export default function Footer() {
               <FontAwesomeIcon icon={faDiscord} />
             </a>
           </div>
-          <p className="pb-4 text-center font-metropolis text-xs text-white break-625:text-sm md:pb-6 md:text-base lg:pb-0 lg:text-sm xl:text-base 2xl:text-2xl">
+          <p className="pb-4 text-center font-raleway text-xs text-white break-625:text-sm md:pb-6 md:text-base lg:pb-0 lg:text-sm xl:text-base 2xl:text-2xl">
             &copy; 2025 HackDavis • Made with ☕️ & 💛 in Davis
           </p>
         </div> */}

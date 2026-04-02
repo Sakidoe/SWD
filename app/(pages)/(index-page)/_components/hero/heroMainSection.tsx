@@ -14,7 +14,7 @@ export default function HeroSection() {
   return (
     <div className="relative h-[785px] w-full overflow-hidden background-dark break-625:h-[1022px]">
       <div
-        className="relative h-[765px] w-full [--gradient-position:15%_100.71%] break-625:[--gradient-position:35%_100.71%] sm:[--gradient-position:30%_100.71%] md:[--gradient-position:0%_70.71%] lg:[--gradient-position:10%_78.71%] xl:[--gradient-position:23%_78.71%]"
+        className="relative h-[765px] w-full [--gradient-position:50%_100.71%] break-625:[--gradient-position:50%_100.71%] sm:[--gradient-position:50%_100.71%] md:[--gradient-position:50%_100.71%] lg:[--gradient-position:50%_100.71%] xl:[--gradient-position:50%_100.71%]"
         style={{
           background:
             'radial-gradient(70.15% 84.57% at var(--gradient-position), #6b86ae 0%, #48616a 28%, #A4B9CE 53.02%, #515e63 100%)',
@@ -44,12 +44,13 @@ export default function HeroSection() {
             height={50}
           />
         </div>
-        <div className="absolute z-[10] hidden pl-[376px] pt-[217px] md:block">
+        <div className="absolute z-[30] hidden pl-[500px] pt-[217px] md:block">
           <Image
-            src="/Hero/cloud_two.svg"
-            alt="Cloud"
-            width={379}
-            height={118}
+            src="/Hero/swd_airplane.svg"
+            alt="Airplane"
+            width={568}
+            height={177}
+            className={styles.huh}
           />
         </div>
         <div className="absolute left-[100px] top-[350px] z-[10] hidden md:block lg:left-[300px] lg:top-[380px] lg:pl-[100px] xl:left-[690px] xl:top-[150px] 2xl:pl-[300px]">
@@ -88,15 +89,15 @@ export default function HeroSection() {
           />
         </div>
 
-        <div className="absolute left-[-15px] z-[80] hidden pt-[515px] break-625:block sm:left-[-15px] sm:pt-[485px] md:left-[-100px] md:pt-[360px] lg:left-[0px] lg:pt-[360px] xl:pt-[298px]">
-          {/* <Image
-            src="/Hero/medium_green_mountain.svg"
+        {/* <div className="absolute left-[-15px] z-[80] hidden pt-[515px] break-625:block sm:left-[-15px] sm:pt-[485px] md:left-[-100px] md:pt-[360px] lg:left-[0px] lg:pt-[360px] xl:pt-[298px]">
+          <Image
+            src="/Hero/test_fish.svg"
             alt="Medium green mountain"
             width={306}
             height={360}
             className="h-[180px] w-[153px] md:h-[294px] md:w-[252px] lg:h-[294px] lg:w-[252px] xl:h-[360px] xl:w-[306px]"
-          /> */}
-        </div>
+          />
+        </div> */}
         <div className="absolute z-[130] hidden sm:left-[-20px] sm:block sm:pt-[548px] md:left-[-50px] md:pl-[-60px] md:pt-[474px] lg:left-[0px] lg:pl-[-80px] xl:pt-[463px]">
           {/* <Image
             src="/Hero/side_mountain.svg"
@@ -161,7 +162,7 @@ export default function HeroSection() {
           />
         </div>
 
-        <div className="absolute left-[-12px] z-[60] pt-[497px] break-625:left-[-190px] break-625:pt-[555px] sm:left-[-20px] sm:pt-[545px] md:left-[-250px] md:pt-[305px] lg:left-[-50px] lg:pt-[385px] xl:left-[195px] xl:pt-[384px]">
+        <div className="absolute left-1/2 -translate-x-1/2 z-[60] pt-[527px] break-625:left-1/2 break-625:-translate-x-1/2 break-625:pt-[585px] sm:left-1/2 sm:-translate-x-1/2 sm:pt-[575px] md:left-1/2 md:-translate-x-1/2 md:pt-[335px] lg:left-1/2 lg:-translate-x-1/2 lg:pt-[415px] xl:left-1/2 xl:-translate-x-1/2 xl:pt-[414px]">
           <HeroSun />
         </div>
         <div className="absolute left-[0px] z-[115] w-full pt-[680px] break-625:pt-[750px] sm:pt-[720px] md:pt-[600px] lg:pt-[565px]">
@@ -182,7 +183,7 @@ export default function HeroSection() {
             className="h-[126.522px] w-[522.44px] break-625:h-[148px] break-625:w-[548px] sm:h-[236px] sm:w-[880px] md:h-[236px] md:w-[880px] lg:h-[293px] lg:w-[1096px] xl:h-[293px] xl:w-[1096px]"
           /> */}
         </div>
-        <div className="relative z-[210] flex h-full justify-center px-[20px] pt-[177px] break-625:justify-end break-625:px-0 break-625:pr-[110px] break-625:pt-[140px] break-625:pt-[185px]">
+        <div className="relative z-[210] flex h-full justify-center px-[20px] pt-[177px] break-625:justify-start break-625:px-0 break-625:pl-[110px] break-625:pt-[140px] break-625:pt-[185px]">
           <HeroInfo />
         </div>
       </div>

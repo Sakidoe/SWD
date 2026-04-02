@@ -86,7 +86,7 @@ export default function Archives() {
     <CarouselContextProvider>
       <div className={styles.container}>
         <div className="flex flex-row items-center justify-between px-[13%] sm:px-16">
-          <h2 className="font-metropolis text-xl font-bold text-[#123041] sm:text-[2.25rem]">
+          <h2 className="font-raleway text-xl font-bold text-[#123041] sm:text-[2.25rem]">
             From the archive
           </h2>
           <div className={styles.arrow_container}>

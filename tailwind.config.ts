@@ -32,10 +32,7 @@ export default {
         'landing-text-space-right': 'var(--landing-text-space-right)',
       },
       fontFamily: {
-        metropolis: 'var(--font-metropolis)',
-        montserrat: 'var(--font-montserrat)',
-        inter: 'var(--font-inter)',
-        jakarta: 'var(--font-jakarta)',
+        raleway: 'var(--font-raleway)',
       },
       animation: {
         'spin-slow': 'spin-from-center 30s linear infinite',

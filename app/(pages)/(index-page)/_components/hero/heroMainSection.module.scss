@@ -37,16 +37,17 @@ $wave-period: 5s;
     }
 }
 
-@keyframes wave-4-motion {
-    0% {
-        transform: translateX(3%);
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
     }
     50% {
-        transform: translateX(calc($wave-amplitude + 3%));
+        transform: translateY(-10px);
     }
-    100% {
-        transform: translateX(3%);
-    }
+}
+
+.huh {
+    animation: float 3s ease-in-out infinite;
 }
 
 .dark_water_layer {
