@@ -9,6 +9,7 @@ import LightWaterLayer from '@public/Hero/light_water_layer.svg';
 import LightBeachLayer from '@public/Hero/light_beach_layer.svg';
 import DarkBeachLayer from '@public/Hero/dark_beach_layer.svg';
 import NightGrounds from '@public/Hero/night_grounds.svg';
+import ShootingStars from '@components/Effects/ShootingStars';
 
 export default function HeroSection() {
   return (
@@ -20,6 +21,8 @@ export default function HeroSection() {
             'radial-gradient(70.15% 84.57% at var(--gradient-position), #6b86ae 0%, #48616a 28%, #A4B9CE 53.02%, #515e63 100%)',
         }}
       >
+        {/* falling + twinkling stars over the night sky */}
+        <ShootingStars className="z-[15] h-[60%]" />
         <div className="absolute z-[10] hidden pl-[-169px] pt-[-51px] break-625:block">
           <Image
             src="/Hero/cloud_one.svg"
@@ -116,15 +119,6 @@ export default function HeroSection() {
             className="h-[223.5px] w-[378px] md:h-[334px] md:w-[576px] lg:h-[334px] lg:w-[576px] xl:h-[439px] xl:w-[755px]"
           /> */}
         </div>
-        <div className="absolute z-[120] hidden pl-[30px] pt-[642px] break-625:block sm:pl-[140px] sm:pt-[642px] md:pl-[140px] lg:pl-[200px] xl:pl-[280px]">
-          {/* <Image
-            src="/Hero/band.svg"
-            alt="Band"
-            width={352}
-            height={215}
-            className="h-[107.5px] w-[176px] md:h-[180px] md:w-[288px] lg:h-[180px] lg:w-[288px] xl:h-[215px] xl:w-[352px]"
-          /> */}
-        </div>
         {/* <div className="xl:1/3 absolute right-[-20px] top-[-1px] z-[110] w-2/5 justify-end pt-[611px] break-625:pt-[657px] md:right-[-15px] lg:right-[-20px] xl:right-[-40px] xl:pt-[657px] 2xl:w-1/4">
           <div className="relative">
             <Image
@@ -152,16 +146,6 @@ export default function HeroSection() {
             />
           </div>
         </div> */}
-        <div className="absolute left-[0px] z-[120] block pt-[431px] break-625:hidden">
-          <Image
-            src="/Hero/grass_mobile.svg"
-            alt="grass"
-            width={240}
-            height={355}
-            className="h-[355px] w-[240px]"
-          />
-        </div>
-
         <div className="absolute left-1/2 -translate-x-1/2 z-[60] pt-[527px] break-625:left-1/2 break-625:-translate-x-1/2 break-625:pt-[585px] sm:left-1/2 sm:-translate-x-1/2 sm:pt-[575px] md:left-1/2 md:-translate-x-1/2 md:pt-[335px] lg:left-1/2 lg:-translate-x-1/2 lg:pt-[415px] xl:left-1/2 xl:-translate-x-1/2 xl:pt-[414px]">
           <HeroSun />
         </div>

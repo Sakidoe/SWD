@@ -1,0 +1,38 @@
+@keyframes boat-bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(2deg);
+  }
+}
+
+.boat {
+  animation: boat-bob 5s ease-in-out infinite;
+  transform-origin: 50% 80%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boat {
+    animation: none;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px 20px;
+  border-radius: 24px;
+  background: rgba(255, 251, 242, 0.85);
+  border: 2px solid rgba(217, 185, 140, 0.55);
+  box-shadow: 0 6px 24px rgba(88, 69, 43, 0.12);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 32px rgba(88, 69, 43, 0.2);
+  }
+}

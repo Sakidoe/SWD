@@ -31,23 +31,29 @@ const links = [
     page: '/',
     path: '/?section=home', // remove section if scroll issue fixed
   },
-  // {
-  //   ids: ['donate'],
-  //   body: 'DONATE',
-  //   page: '/',
-  //   path: '/?section=donate',
-  // },
-  // {
-  //   ids: ['about'],
-  //   body: 'ABOUT',
-  //   page: '/about-us',
-  //   path: '/about-us?section=about', // remove section if scroll issue fixed
-  // },
   {
-    ids: ['faq'], //change later
-    body: 'SERVICES',
+    ids: ['team'],
+    body: 'TEAM',
     page: '/',
-    path: '/?section=faq',
+    path: '/?section=team',
+  },
+  {
+    ids: ['projects'],
+    body: 'PROJECTS',
+    page: '/',
+    path: '/?section=projects',
+  },
+  {
+    ids: ['about', 'about-page'],
+    body: 'ABOUT',
+    page: '/about-us',
+    path: '/about-us?section=about', // remove section if scroll issue fixed
+  },
+  {
+    ids: ['contact'],
+    body: 'CONTACT',
+    page: '/contact',
+    path: '/contact?section=contact',
   },
 ] as NavLink[];
 
@@ -57,49 +63,70 @@ const sections = [
     page: '/',
     baseColor: '#1589BE',
     activeColor: '#005271',
-    background: 'rgba(255, 255, 255, 0.50)',
+    background: 'rgba(255, 255, 255, 0.22)',
   },
   {
     id: 'underwater',
     page: '/',
     baseColor: '#FFFFFF',
     activeColor: '#FFC53D',
-    background: 'rgba(136, 136, 136, 0.50)',
+    background: 'rgba(255, 255, 255, 0.10)',
+  },
+  {
+    id: 'team',
+    page: '/',
+    baseColor: '#FFFFFF',
+    activeColor: '#FFC53D',
+    background: 'rgba(255, 255, 255, 0.10)',
+  },
+  {
+    id: 'projects',
+    page: '/',
+    baseColor: '#FFFFFF',
+    activeColor: '#FFC53D',
+    background: 'rgba(255, 255, 255, 0.10)',
+  },
+  {
+    id: 'contact',
+    page: '/contact',
+    baseColor: '#FFFFFF',
+    activeColor: '#FFC53D',
+    background: 'rgba(255, 255, 255, 0.10)',
   },
   {
     id: 'donate',
     page: '/',
     baseColor: '#FFFFFF',
     activeColor: '#AFD157',
-    background: 'rgba(136, 136, 136, 0.50)',
+    background: 'rgba(255, 255, 255, 0.10)',
   },
   {
     id: 'faq',
     page: '/',
     baseColor: '#FFFFFF',
     activeColor: '#AFD157',
-    background: 'rgba(136, 136, 136, 0.50)',
+    background: 'rgba(255, 255, 255, 0.10)',
   },
   {
     id: 'sponsors',
     page: '/',
     baseColor: '#FFFFFF',
     activeColor: '#FFFFFF',
-    background: 'rgba(136, 136, 136, 0.50)',
+    background: 'rgba(255, 255, 255, 0.10)',
   },
   {
     id: 'about',
     page: '/about-us',
     baseColor: '#1589BE',
     activeColor: '#005271',
-    background: 'rgba(255, 255, 255, 0.50)',
+    background: 'rgba(255, 255, 255, 0.22)',
   },
   {
     id: 'about-page',
     page: '/about-us',
     baseColor: '#FFFFFF',
     activeColor: '#005271',
-    background: 'rgba(136, 136, 136, 0.50)',
+    background: 'rgba(255, 255, 255, 0.10)',
   },
 ] as Section[];
 

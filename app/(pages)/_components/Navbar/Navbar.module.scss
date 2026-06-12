@@ -36,8 +36,9 @@
         left: 0;
         padding: 0;
         gap: 0;
-        background: rgba(74, 74, 74, 0.50);
-        backdrop-filter: blur(12.5px);
+        background: rgba(30, 45, 70, 0.35);
+        backdrop-filter: blur(28px) saturate(160%);
+        -webkit-backdrop-filter: blur(28px) saturate(160%);
         transform: translateY(-100%);
         transition: transform 0.4s;
 
@@ -60,23 +61,56 @@
     display: flex;
     flex-direction: row;
     pointer-events: auto;
+    position: relative;
+    overflow: hidden;
     gap: 48px;
-    border-radius: 40px;
-    border: 1px solid var(--border-white);
-    backdrop-filter: blur(10px);
+    border-radius: 100px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
     padding: 16px 48px;
+    box-shadow:
+        0 8px 32px rgba(23, 58, 82, 0.22),
+        inset 0 1px 1px rgba(255, 255, 255, 0.55),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.12);
+    transition: background 0.4s ease, box-shadow 0.4s ease;
+
+    // liquid-glass specular sheen
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        background: linear-gradient(
+            125deg,
+            rgba(255, 255, 255, 0.32) 0%,
+            rgba(255, 255, 255, 0.05) 40%,
+            rgba(255, 255, 255, 0.02) 60%,
+            rgba(255, 255, 255, 0.18) 100%
+        );
+        pointer-events: none;
+    }
 
     .link {
+        position: relative;
+        z-index: 1;
         color: var(--text-light);
         font-family: var(--font-raleway);
         font-weight: 400;
         font-size: 1.125rem;
         letter-spacing: 0.36px;
         line-height: 100%;
-        transition: transform 0.3s, color 0.5s ease-out;
+        padding: 6px 14px;
+        margin: -6px -14px;
+        border-radius: 100px;
+        transition:
+            transform 0.3s,
+            color 0.5s ease-out,
+            background 0.3s ease;
 
         &:hover {
             transform: translateY(-0.1rem);
+            background: rgba(255, 255, 255, 0.18);
         }
 
         &.active {
@@ -95,13 +129,23 @@
         border-radius: 0;
         background: none !important;
         backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        box-shadow: none;
+        overflow: visible;
+
+        &::before {
+            display: none;
+        }
 
         .link {
             font-weight: 400;
             color: var(--text-light) !important;
+            padding: 0;
+            margin: 0;
 
             &:hover {
                 transform: none;
+                background: none;
             }
 
             &.active {
