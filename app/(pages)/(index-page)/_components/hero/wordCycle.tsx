@@ -5,8 +5,9 @@ import styles from './wordCycle.module.scss';
 import { SwitchTransition, CSSTransition } from 'react-transition-group';
 
 const words = [
-  'Text A',
-  'Text B',
+  'Modern',
+  'Custom',
+  'Responsive',
 ];
 
 const WordCycle = () => {

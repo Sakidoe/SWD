@@ -89,7 +89,7 @@ export default function ScrollCompanion() {
         }}
       />
 
-      {/* the traveler — centered on the track, offset up by half its size */}
+      {/* the traveler, centered on the track, offset up by half its size */}
       <div
         ref={wrapRef}
         className="absolute left-1/2 top-[-20px] ml-[-20px]"

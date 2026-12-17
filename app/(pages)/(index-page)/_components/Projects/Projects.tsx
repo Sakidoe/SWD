@@ -15,24 +15,24 @@ const projects: Project[] = [
   {
     title: 'Personal Portfolios',
     description:
-      'Blurb describing the project, the client, and the outcome it delivered.',
-    tags: ['Next.js', 'Design'],
+      "Custom portfolio sites that showcase each client's work, story, and personality, designed to look great on every screen.",
+    tags: ['Portfolio', 'Custom Design'],
     href: '#',
     palette: ['#FFC53D', '#3A9FC4', '#E2725B'],
   },
   {
     title: 'UCDavisBadminton.com',
     description:
-      'Blurb describing the project, the client, and the outcome it delivered.',
-    tags: ['E-Commerce', 'React'],
+      'The website for the UC Davis badminton community, giving players one place to find club info, updates, and ways to get involved.',
+    tags: ['Organization Site', 'Responsive'],
     href: '#',
     palette: ['#9EE7E5', '#FFC53D', '#7FB732'],
   },
   {
     title: 'DUENDavis.com',
     description:
-      'Blurb describing the project, the client, and the outcome it delivered.',
-    tags: ['Data Viz', 'API'],
+      'A website for DUEN at UC Davis, built to introduce the organization, share what they do, and help new members connect.',
+    tags: ['Organization Site', 'Responsive'],
     href: '#',
     palette: ['#E2725B', '#9EE7E5', '#FFC53D'],
   },
@@ -139,8 +139,8 @@ export default function Projects() {
             Completed Projects
           </h2>
           <p className="mx-auto mt-4 max-w-[640px] text-center font-raleway text-base text-white/70 sm:text-lg">
-            Blurb summarizing the kind of work we ship — a few highlights from
-            the depths of our portfolio.
+            A few recent projects, from personal portfolios to websites for
+            campus organizations.
           </p>
 
           <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

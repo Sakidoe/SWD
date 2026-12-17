@@ -69,8 +69,7 @@ export default function Footer() {
               </p>
             </div>
             <p className="max-w-[320px] text-center font-raleway text-sm leading-[160%] text-white/60 lg:text-left">
-              Blurb — one-line tagline about building websites from dusk till
-              dawn.
+              Building websites from dusk till dawn.
             </p>
           </div>
 
@@ -133,7 +132,7 @@ export default function Footer() {
         </div>
 
         <p className="pb-8 text-center font-raleway text-xs text-white/50 sm:text-sm">
-          &copy; 2026 Sakido Web Development, LLC · Blurb rights line
+          &copy; 2026 Sakido Web Development, LLC · All rights reserved.
         </p>
       </div>
     </footer>

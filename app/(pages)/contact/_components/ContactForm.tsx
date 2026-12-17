@@ -38,7 +38,7 @@ export default function ContactForm() {
           Message sent!
         </h3>
         <p className="mt-3 max-w-[380px] font-raleway text-sm leading-[160%] text-white/70">
-          Blurb thanking the sender and setting expectations for a reply.
+          Thanks for reaching out! We will read your message and get back to you soon.
         </p>
         <button
           onClick={() => setSubmitted(false)}

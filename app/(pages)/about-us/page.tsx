@@ -1,4 +1,4 @@
-/* Fresh SWD About page — starry-night-to-shore theme, all decorative art inline SVG. */
+/* Fresh SWD About page: starry-night-to-shore theme; all decorative art inline SVG. */
 
 import ShootingStars from '@components/Effects/ShootingStars';
 
@@ -12,28 +12,28 @@ const values: Value[] = [
   {
     title: 'Craft',
     blurb:
-      'Blurb about caring deeply for the details — pixels, performance, and polish.',
+      'Every page is built with care, from layout and animation down to load times and accessibility.',
     accent: '#FFC53D',
   },
   {
     title: 'Clarity',
     blurb:
-      'Blurb about honest communication, plain language, and no surprises.',
+      'Plain language, honest timelines, and regular updates, so you always know where your project stands.',
     accent: '#9EE7E5',
   },
   {
     title: 'Current',
     blurb:
-      'Blurb about staying with the tide — modern tools, modern practices.',
+      'Modern frameworks and best practices keep your site fast, secure, and easy to grow.',
     accent: '#E2725B',
   },
 ];
 
 const milestones = [
-  { year: '20XX', text: 'Blurb about how Sakido started — the first spark.' },
-  { year: '20XX', text: 'Blurb about an early project or turning point.' },
-  { year: '20XX', text: 'Blurb about growing the team and the toolkit.' },
-  { year: 'Now', text: 'Blurb about where we are headed next.' },
+  { year: 'Start', text: 'Sakido began with a simple goal: help people get online with websites they are proud to share.' },
+  { year: 'Grow', text: 'Early projects for student organizations and clubs shaped how we plan, design, and ship.' },
+  { year: 'Today', text: 'We build portfolios, organization sites, and custom web experiences for clients of every size.' },
+  { year: 'Next', text: 'We are always learning new tools and taking on new work. Your project could be next.' },
 ];
 
 /* ---------- Inline SVG art (original) ---------- */
@@ -129,8 +129,10 @@ export default function AboutUs() {
             About Sakido
           </h1>
           <p className="mt-6 max-w-[680px] font-raleway text-base leading-[160%] text-white/80 sm:text-lg">
-            Blurb introducing the studio — a sentence or two on who we are,
-            what kind of web work we do, and the spirit we bring to it.
+            Sakido Web Development is an independent studio that designs and
+            builds websites for small businesses, organizations, and creators.
+            We care about clean design, fast performance, and making the whole
+            process easy.
           </p>
         </div>
         <ShoreDivider />

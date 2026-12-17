@@ -1,7 +1,7 @@
 import styles from './ShootingStars.module.scss';
 
 /* Shooting stars + twinkles for night-sky sections (original inline SVG).
-   Pure CSS animations — overlay is pointer-events-none and clipped. */
+   Pure CSS animations; overlay is pointer-events-none and clipped. */
 
 interface Streak {
   top: string;

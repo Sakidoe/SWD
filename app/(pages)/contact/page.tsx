@@ -75,7 +75,7 @@ export default function Contact() {
       <StarField />
       <ShootingStars className="h-[420px]" />
 
-      {/* drifting paper plane — reusing the hero airplane asset */}
+      {/* drifting paper plane, reusing the hero airplane asset */}
       <div className="absolute right-[4%] top-[120px] z-10 hidden w-[260px] opacity-90 md:block lg:w-[340px]">
         <Image
           src="/Hero/swd_airplane.svg"
@@ -91,8 +91,9 @@ export default function Contact() {
           Get in Touch
         </h1>
         <p className="mt-5 max-w-[560px] font-raleway text-base leading-[160%] text-white/80 sm:text-lg">
-          Blurb inviting visitors to reach out — what kinds of projects you
-          take on and how quickly you usually reply.
+          Have a project in mind? Whether you need a brand new website, a
+          redesign, or help with an existing site, send a message and we will
+          get back to you as soon as we can.
         </p>
 
         <div className="mt-14 flex flex-col gap-12 lg:flex-row lg:gap-16">
@@ -110,7 +111,7 @@ export default function Contact() {
                   Send a message in a bottle
                 </h3>
                 <p className="mt-2 font-raleway text-sm leading-[160%] text-white/70">
-                  Blurb — or just email us directly and skip the tide.
+                  Prefer email? Reach out directly and skip the tide.
                 </p>
               </div>
             </div>
@@ -123,7 +124,7 @@ export default function Contact() {
                 huangrichard74@gmail.com
               </a>
               <p className="font-raleway text-sm text-white/60">
-                Based in Placeholder City, CA · Working with clients everywhere
+                Working remotely with clients everywhere
               </p>
             </div>
           </div>

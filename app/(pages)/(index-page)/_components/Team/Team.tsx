@@ -15,7 +15,7 @@ const members: Member[] = [
     name: 'Richard Huang',
     role: 'Lead Software Developer',
     blurb: '3+ years of experience in professional web development.',
-    photo: '/team/richard_prof_portrait.jpeg',
+    photo: '/images/richard.png',
     accent: '#4C6792',
   },
 ];

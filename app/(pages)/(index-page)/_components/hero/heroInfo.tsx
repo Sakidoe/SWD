@@ -12,13 +12,13 @@ export default function HeroInfo() {
           <span className="text-white">
             <WordCycle />
           </span>
-          <span className="text-white/50">Blurb</span>
+          <span className="text-white/50">websites by</span>
         </p>
         <h1 className="font-raleway text-[45px] font-bold leading-[115%] tracking-[0.9px] text-white break-625:text-[66px] break-625:leading-[100%] break-625:tracking-[3.52px] md:text-[88px]">
-          Blurb
+          Sakido
         </h1>
         <p className="mt-[31px] font-raleway text-[16px] font-normal tracking-[0.48px] text-white break-625:text-[20px]">
-          Blurb?
+          Fast, beautiful sites for small businesses, organizations, and creators.
         </p>
       </div>
 

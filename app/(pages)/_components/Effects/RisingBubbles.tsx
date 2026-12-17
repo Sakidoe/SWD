@@ -1,7 +1,7 @@
 import styles from './RisingBubbles.module.scss';
 
 /* Rising bubbles for underwater sections (original inline SVG).
-   Pure CSS animations — overlay is pointer-events-none and clipped. */
+   Pure CSS animations; overlay is pointer-events-none and clipped. */
 
 interface Bubble {
   left: string;
