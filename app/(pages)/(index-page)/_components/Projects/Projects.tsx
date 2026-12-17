@@ -17,7 +17,7 @@ const projects: Project[] = [
     description:
       "Custom portfolio sites that showcase each client's work, story, and personality, designed to look great on every screen.",
     tags: ['Portfolio', 'Custom Design'],
-    href: '#',
+    href: 'https://richardhuang.vercel.app',
     palette: ['#FFC53D', '#3A9FC4', '#E2725B'],
   },
   {
@@ -25,7 +25,7 @@ const projects: Project[] = [
     description:
       'The website for the UC Davis badminton community, giving players one place to find club info, updates, and ways to get involved.',
     tags: ['Organization Site', 'Responsive'],
-    href: '#',
+    href: 'https://ucdavisbadminton.com',
     palette: ['#9EE7E5', '#FFC53D', '#7FB732'],
   },
   {
@@ -33,7 +33,7 @@ const projects: Project[] = [
     description:
       'A website for DUEN at UC Davis, built to introduce the organization, share what they do, and help new members connect.',
     tags: ['Organization Site', 'Responsive'],
-    href: '#',
+    href: 'https://duendavis.com',
     palette: ['#E2725B', '#9EE7E5', '#FFC53D'],
   },
 ];
@@ -145,7 +145,13 @@ export default function Projects() {
 
           <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {projects.map((project) => (
-              <Link key={project.title} href={project.href} className={styles.card}>
+              <Link
+                key={project.title}
+                href={project.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.card}
+              >
                 <BrowserThumb palette={project.palette} />
                 <div className="px-5 pb-6 pt-4">
                   <h3 className="font-raleway text-xl font-bold text-white">
